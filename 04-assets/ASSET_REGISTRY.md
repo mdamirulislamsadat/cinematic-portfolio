@@ -1,0 +1,19 @@
+# Asset Registry
+Every asset: origin, tool, license, where used, size. If the license is unclear, the asset isn't used.
+
+Phase 0 — initialized 2026-09-27
+
+| Asset | Source file | Made with / from | License | Used in | Web size |
+|---|---|---|---|---|---|
+| Block texture atlas (32 tiles, 32×32 px each: grass, dirt, stone, sand, gravel, plaster, timber, roof, cobble, lighthouse brick, stone brick, log, leaves, far forest, glass, lamp, metal, snow, window, planks, clock face, farmland, tall grass, 3 flowers) | 03-design/look-dev/v1-home.html (painter functions) | Generated procedurally in code at page load | Original (ours) | Look-dev v1 | 0 KB (made in the browser) |
+| Lighthouse, houses, clock tower, trees, terrain, far castle-city | 03-design/look-dev/v1-home.html (generator functions) | Generated procedurally in code at page load | Original (ours) | Look-dev v1 | 0 KB (made in the browser) |
+| UI font | none: system monospace (Consolas / Menlo) | — | — | Look-dev v1, v2 | 0 KB |
+| Textures v2 (64×64 tiles, adds leaf-cluster card and a second grass sprite) | 03-design/look-dev/v2-home.html | Generated procedurally in code at page load | Original (ours) | Look-dev v2 | 0 KB (made in the browser) |
+| Sounds v2: ambient pad (D-major chord of sine tones), wind (filtered noise), hover tick, open/close swell | 03-design/look-dev/v2-home.html (audioInit, tick, swell) | Generated with the Web Audio API at runtime | Original (ours) | Look-dev v2 | 0 KB (made in the browser) |
+| v3 world and buildings: terrain with gorge, lake, bay and sea cave; hollow lighthouse; clock tower; two crowned statues; lake pavilion; tiered castle-city with rock prow and spire; white sea castle; ship; lantern room; coarse far-land stand-ins | 03-design/look-dev/v3-loop.html (generators and build* functions) | Generated procedurally in code at page load; designs after the build video's places (AGENTS.md Section 2 owner amendment) | Original (ours) | Look-dev v3 | 0 KB (made in the browser) |
+| v3 textures added: slate roof, dark stone, crystal, rune, sail, banner | 03-design/look-dev/v3-loop.html (tile painters) | Generated procedurally in code | Original (ours) | Look-dev v3 | 0 KB |
+| v3 link icons (git branch, "in", envelope, CV page) as mote targets | 03-design/look-dev/v3-loop.html (shapePoints) | Drawn with canvas paths and text in code; simple generic glyphs, not the brands' logos | Original (ours) | Look-dev v3 | 0 KB |
+| Sounds v3: v2 set plus glide whoosh and link chime | 03-design/look-dev/v3-loop.html | Generated with the Web Audio API at runtime | Original (ours) | Look-dev v3 | 0 KB |
+| Textures v4: mostly-green grass sides, roots over dirt, rough rock with cracks (stone, dark stone, mossy stone), leaf clusters (oak, birch, spruce, autumn), birch bark, packed-earth path, white ashlar, brick, clay shingles, lantern, fern, reeds, poppy, a 3×3 clock face | 03-design/look-dev/v4-world.html (tile painters) | Generated procedurally in code | Original (ours) | Look-dev v4 | 0 KB (made in the browser) |
+| v4 world and buildings: oaks with branches, birches, spruces, bushes, giant lantern trees, timber-framed cottages, humpbacked stone bridge, clock tower with belfry and spire, robed statues with lanterns, lantern-tree island with pavilion, tiered white city with its tower, white sea castle, lantern grove | 03-design/look-dev/v4-world.html (generators and build* functions) | Generated procedurally in code; design language after the build video's places (AGENTS.md Section 2 owner amendment) | Original (ours) | Look-dev v4 | 0 KB (made in the browser) |
+| Sounds v4: low hum, river, birdsong, grass-pluck hover, block-break crunch, rebuild thunks, link chime (the v2/v3 pad, wind, tick, swell and whoosh are no longer used in v4) | 03-design/look-dev/v4-world.html (audioInit, birdCall, pluck, crunch, rebuild, chime) | Generated with the Web Audio API at runtime | Original (ours) | Look-dev v4 | 0 KB |
